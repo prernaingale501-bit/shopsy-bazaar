@@ -9,7 +9,16 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
+        default: "bg-primary text-primary-foreground shadow hover:bg-primary-hover",
+        brand:
+          "bg-primary text-primary-foreground font-semibold shadow-brand hover:bg-primary-hover active:scale-[0.98] transition-all",
+        "brand-outline":
+          "border border-primary/40 bg-card text-primary font-semibold hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all",
+        marigold:
+          "bg-marigold text-marigold-foreground font-bold shadow-sm hover:bg-marigold-deep active:scale-[0.98] transition-all",
+        "hero-light":
+          "bg-card text-primary font-bold shadow-lg hover:bg-marigold hover:text-marigold-foreground active:scale-[0.98] transition-all",
+        soft: "bg-primary-soft text-primary font-semibold hover:bg-secondary",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:
           "border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground",
@@ -21,6 +30,7 @@ const buttonVariants = cva(
         default: "h-9 px-4 py-2",
         sm: "h-8 rounded-md px-3 text-xs",
         lg: "h-10 rounded-md px-8",
+        xl: "h-12 rounded-full px-8 text-base",
         icon: "h-9 w-9",
       },
     },

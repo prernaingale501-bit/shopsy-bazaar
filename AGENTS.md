@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Shop rules (price buckets, filters, cart totals, checkout validation) live as pure functions in `src/lib/shop.ts` with tests in `src/test/shop.test.ts`; UI components only call them, so rules stay testable in one place.
+- Product catalogue is static mock data in `src/lib/catalog.ts`; cart, wishlist and drawer state live in `ShopProvider` (`src/hooks/use-shop.tsx`) — no backend yet, so swapping to a real catalogue only touches these two files.
+- Storefront UI lives in `src/components/shop/`; colours come only from tokens in `src/styles.css`.
