@@ -1,5 +1,7 @@
 # Plum Market
 
+**Live project:** https://prernaingale501-bit.github.io/plum-market/
+
 Role: Act as an expert Senior Frontend Developer and UI/UX Designer.
 
 Task: Build a modern, responsive, high-conversion fashion e-commerce web application in React (using Tailwind CSS and Lucide React icons) inspired by Meesho’s social-commerce, value-driven shopping experience.
