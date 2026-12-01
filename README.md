@@ -1,4 +1,4 @@
-# Plum Market
+# Shopsy Bazaar
 
 **Live project:** https://prernaingale501-bit.github.io/plum-market/
 
